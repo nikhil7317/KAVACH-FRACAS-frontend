@@ -1,0 +1,66 @@
+/* Train container animation */
+.moving-train {
+  top: 5px;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  animation: moveTrain 35s linear infinite; /* Train movement animation */
+  gap: 10px; /* Space between wagons */
+  cursor: pointer;
+}
+
+/* Train image styling */
+.train-image {
+  width: 100px; /* Adjust train size */
+  height: auto;
+  margin-right: -13px;
+}
+
+/* Styling for each message */
+.message {
+  padding: 3px 5px;
+  position: relative;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  white-space: nowrap;
+  min-width: 150px;
+  text-align: center;
+}
+
+/* Stick-like attachment to the train */
+.message::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: -10px;
+  width: 10px;
+  height: 1px;
+  background: black; /* Connector color */
+  transform: translateY(-50%);
+}
+
+/* Keyframes for the moving train */
+@keyframes moveTrain {
+  0% {
+    transform: translateX(60%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+.my-element {
+  display: inline-block;
+  margin: 0 0.5rem;
+
+  animation: bounce; /* referring directly to the animation's @keyframe declaration */
+  animation-duration: 8s; /* don't forget to set a duration! */
+}
+
+.super-admin-dialog-wrapper button {
+  display: none !important;
+}
+

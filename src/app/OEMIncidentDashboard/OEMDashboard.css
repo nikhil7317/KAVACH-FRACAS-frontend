@@ -1,0 +1,51 @@
+/* Train animation */
+  .moving-train {
+    top: 7px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    animation: moveTrain 50s linear infinite; /* Increased duration from 15s to 25s for slower movement */
+    cursor: pointer; /* Indicate clickable element */
+  }
+  
+/* Train image styling */
+  .train-image {
+    width: 100px; /* Adjust train size */
+    height: auto;
+    margin-right: 0; /* No margin, as flag is attached directly */
+  }
+  
+  .message {
+    position: relative;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 5px 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    white-space: nowrap;
+  }
+
+  /* Add a stick-like attachment to the train */
+  .message::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: black; /* Stick color */
+    border-radius: 2px;
+  }
+  
+  /* Keyframes for the moving train */
+  @keyframes moveTrain {
+    0% {
+      transform: translateX(350%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+  
